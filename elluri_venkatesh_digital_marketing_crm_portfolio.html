@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elluri Venkatesh — Digital Marketing Manager & CRM Specialist</title>
+  <meta name="description" content="Executive portfolio of Elluri Venkatesh — Digital Marketing Manager, CRM & Performance Marketing Specialist bridging paid acquisition to site visits and closed revenue." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#FFFFFF',
+            alabaster: '#FAFAFA',
+            warmWash: '#FFF8F3',
+            orangeTint: '#FFF7ED',
+            stoneBorder: '#E7E5E4',
+            apricotBorder: '#FED7AA',
+            orangeExec: {
+              DEFAULT: '#EA580C',
+              bright: '#F97316',
+              deep: '#C2410C',
+              soft: 'rgba(234, 88, 12, 0.12)'
+            },
+            ink: '#111827',
+            slateBody: '#4B5563'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base Crisp Orange & White Editorial Styling */
+    :root {
+      --bg-canvas: #FFFFFF;
+      --orange-primary: #EA580C;
+      --orange-bright: #F97316;
+      --ink-primary: #111827;
+    }
+
+    body {
+      background-color: #FFFFFF;
+      color: #111827;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: rgba(234, 88, 12, 0.16);
+      color: #C2410C;
+    }
+
+    /* Subtle Architectural Grid Overlay */
+    .bg-editorial-grid {
+      background-size: 56px 56px;
+      background-image: 
+        linear-gradient(to right, rgba(234, 88, 12, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(234, 88, 12, 0.045) 1px, transparent 1px);
+    }
+
+    /* Elevated White Card Craft with Soft Diffused Shadow */
+    .editorial-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFDFB 100%);
+      border: 1px solid #E7E5E4;
+      box-shadow: 0 12px 32px -10px rgba(17, 24, 39, 0.06), 0 4px 12px -4px rgba(234, 88, 12, 0.04);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease;
+    }
+
+    .editorial-card:hover {
+      border-color: #FDBA74;
+      box-shadow: 0 20px 44px -12px rgba(234, 88, 12, 0.12), 0 6px 16px -4px rgba(17, 24, 39, 0.06);
+    }
+
+    /* Vibrant Executive Orange Text Gradient */
+    .text-orange-gradient {
+      background: linear-gradient(135deg, #F97316 0%, #EA580C 55%, #C2410C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Subtle Interactive Cursor Spotlight */
+    #cursor-glow {
+      position: fixed;
+      width: 480px;
+      height: 480px;
+      border-radius: 50%;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(249, 115, 22, 0.065) 0%, rgba(249, 115, 22, 0) 70%);
+      transform: translate(-50%, -50%);
+      z-index: 1;
+      transition: opacity 0.4s ease;
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Stage Button Active State */
+    .stage-pill.active {
+      background: linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%);
+      border-color: #EA580C;
+      box-shadow: 0 14px 30px -10px rgba(234, 88, 12, 0.2), inset 0 0 0 1px rgba(234, 88, 12, 0.25);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAFAFA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FDBA74;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #EA580C;
+    }
+
+    /* Pulse indicator */
+    @keyframes subtlePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    .pulse-dot {
+      animation: subtlePulse 2.4s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink bg-editorial-grid antialiased relative">
+
+  <!-- Interactive Ambient Spotlight -->
+  <div id="cursor-glow" class="hidden md:block"></div>
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Sticky Glassmorphic Header & Mobile Navigation -->
+  <header class="fixed top-4 inset-x-0 z-40 px-4 sm:px-6 lg:px-8">
+    <nav class="max-w-6xl mx-auto rounded-2xl bg-white/85 backdrop-blur-xl border border-stoneBorder px-4 sm:px-6 py-3 flex items-center justify-between shadow-[0_10px_30px_-10px_rgba(17,24,39,0.08)]">
+      <!-- Brand Monogram -->
+      <a href="#overview" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-orangeExec-bright to-orangeExec flex items-center justify-center font-serif text-lg font-bold text-white shadow-md shadow-orangeExec/25 group-hover:scale-105 transition-transform">
+          EV
+        </div>
+        <div class="hidden sm:block">
+          <p class="text-xs font-mono font-semibold tracking-widest uppercase text-ink">Elluri Venkatesh</p>
+          <p class="text-[11px] text-slateBody">Growth &amp; CRM Architecture</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden lg:flex items-center gap-7 text-xs font-medium tracking-wide text-slateBody">
+        <a href="#architecture" class="hover:text-orangeExec transition-colors">Growth Funnel</a>
+        <a href="#experience" class="hover:text-orangeExec transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-orangeExec transition-colors">Skills &amp; Stack</a>
+        <a href="#education" class="hover:text-orangeExec transition-colors">Education</a>
+        <a href="#contact" class="hover:text-orangeExec transition-colors">Contact</a>
+      </div>
+
+      <!-- Quick Action CTAs -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="copyToClipboard('e.venkatesh219@gmail.com', 'Email address')" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-mono text-ink bg-alabaster hover:bg-orangeTint border border-stoneBorder hover:border-apricotBorder transition-all cursor-pointer" title="Copy Email">
+          <svg class="w-3.5 h-3.5 text-orangeExec" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span>Copy Email</span>
+        </button>
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-orangeExec-bright to-orangeExec hover:from-orangeExec hover:to-orangeExec-deep text-white transition-all shadow-md shadow-orangeExec/20">
+          <span>Hire / Consult</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl bg-alabaster border border-stoneBorder text-ink hover:border-orangeExec" aria-label="Toggle Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden max-w-6xl mx-auto mt-2 rounded-2xl bg-white/95 backdrop-blur-2xl border border-stoneBorder p-4 shadow-xl">
+      <div class="flex flex-col space-y-1.5 text-sm font-medium text-slateBody">
+        <a href="#architecture" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-orangeTint hover:text-orangeExec">Growth Funnel</a>
+        <a href="#experience" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-orangeTint hover:text-orangeExec">Experience</a>
+        <a href="#skills" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-orangeTint hover:text-orangeExec">Skills &amp; Stack</a>
+        <a href="#education" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-orangeTint hover:text-orangeExec">Education</a>
+        <a href="#contact" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-orangeTint hover:text-orangeExec">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="relative z-10">
+
+    <!-- 1. EDITORIAL HERO SECTION -->
+    <section id="overview" class="pt-32 sm:pt-40 pb-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto relative">
+      <!-- Warm Orange Ambient Radial Glow behind Hero -->
+      <div class="absolute top-16 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-gradient-to-r from-orange-200/45 via-amber-100/40 to-orange-200/45 blur-[110px] rounded-full pointer-events-none -z-10"></div>
+
+      <div class="reveal">
+        <!-- Availability & Location Status Pill -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-orangeTint border border-apricotBorder mb-7 shadow-xs">
+          <span class="w-2 h-2 rounded-full bg-orangeExec pulse-dot"></span>
+          <span class="font-mono text-[11px] sm:text-xs font-medium tracking-wider uppercase text-orangeExec-deep">
+            AVAILABLE FOR GROWTH &amp; MARKETING LEADERSHIP • DAVANGERE, KARNATAKA
+          </span>
+        </div>
+
+        <!-- Display Headline -->
+        <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[82px] font-bold tracking-tight leading-[1.03] text-ink mb-4">
+          ELLURI <span class="text-orange-gradient italic font-semibold">VENKATESH</span>
+        </h1>
+
+        <!-- Role Title -->
+        <p class="font-mono text-sm sm:text-base md:text-lg font-medium text-orangeExec-deep tracking-wide mb-8 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <span>Digital Marketing Manager</span>
+          <span class="text-orangeExec/40">|</span>
+          <span>CRM &amp; Performance Marketing Specialist</span>
+        </p>
+
+        <!-- Executive Summary & Quick Contact Split -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+          <div class="lg:col-span-8 space-y-7">
+            <p class="text-base sm:text-lg md:text-xl text-slateBody leading-relaxed">
+              Results-driven Digital Marketing Manager with experience in <span class="text-ink font-semibold">real estate marketing, lead generation, performance marketing, CRM management, lead nurturing, and marketing automation</span>. Skilled in Meta Ads, Google Ads, campaign optimization, CRM workflows, lead routing, follow-ups, and reporting—with hands-on experience across the complete buyer journey, from lead generation and CRM handling to follow-up, site visits, and sales conversion.
+            </p>
+
+            <!-- Primary & Secondary Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <a href="#contact" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-orangeExec-bright to-orangeExec hover:from-orangeExec hover:to-orangeExec-deep text-white font-semibold text-sm shadow-lg shadow-orangeExec/25 transition-all">
+                <span>Book Strategy Call</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+              <a href="#architecture" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-white hover:bg-orangeTint text-ink hover:text-orangeExec-deep font-semibold text-sm border border-apricotBorder shadow-xs transition-all">
+                <span>Explore Full-Funnel System</span>
+                <svg class="w-4 h-4 text-orangeExec" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Direct Contact Micro-Card -->
+          <div class="lg:col-span-4 editorial-card rounded-2xl p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between text-xs font-mono font-medium uppercase tracking-wider text-slateBody border-b border-stoneBorder pb-2.5">
+              <span>Direct Executive Line</span>
+              <span class="text-orangeExec font-semibold">IST (UTC+5:30)</span>
+            </div>
+            
+            <button onclick="copyToClipboard('+91 9966291014', 'Phone number')" class="flex items-center justify-between p-2.5 rounded-xl bg-alabaster hover:bg-orangeTint border border-stoneBorder hover:border-apricotBorder transition-all text-left group cursor-pointer">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-orangeTint border border-apricotBorder flex items-center justify-center text-orangeExec">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <p class="text-[11px] text-slateBody">Phone / WhatsApp</p>
+                  <p class="text-sm font-mono font-medium text-ink group-hover:text-orangeExec-deep">+91 9966291014</p>
+                </div>
+              </div>
+              <span class="text-[11px] font-mono font-semibold text-orangeExec opacity-80 group-hover:opacity-100">COPY</span>
+            </button>
+
+            <button onclick="copyToClipboard('e.venkatesh219@gmail.com', 'Email address')" class="flex items-center justify-between p-2.5 rounded-xl bg-alabaster hover:bg-orangeTint border border-stoneBorder hover:border-apricotBorder transition-all text-left group cursor-pointer">
+              <div class="flex items-center gap-3 overflow-hidden">
+                <div class="w-8 h-8 rounded-lg bg-orangeTint border border-apricotBorder flex-shrink-0 flex items-center justify-center text-orangeExec">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div class="truncate">
+                  <p class="text-[11px] text-slateBody">Email</p>
+                  <p class="text-sm font-mono font-medium text-ink truncate group-hover:text-orangeExec-deep">e.venkatesh219@gmail.com</p>
+                </div>
+              </div>
+              <span class="text-[11px] font-mono font-semibold text-orangeExec opacity-80 group-hover:opacity-100 ml-2">COPY</span>
+            </button>
+
+            <div class="flex items-center gap-2.5 px-2.5 pt-1 text-xs text-slateBody">
+              <svg class="w-4 h-4 text-orangeExec flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span class="font-medium text-ink">Davangere, Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Executive Metrics Bar -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="editorial-card rounded-2xl p-6 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-orangeTint rounded-bl-full -z-0"></div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-widest text-orangeExec mb-2 relative z-10">01 / Tenure &amp; Depth</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mb-1 relative z-10">4+ Years</h2>
+            <p class="text-sm text-slateBody relative z-10">Sales-to-Marketing Experience across real estate acquisition, CRM, and deal conversion.</p>
+          </div>
+
+          <div class="editorial-card rounded-2xl p-6 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-orangeTint rounded-bl-full -z-0"></div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-widest text-orangeExec mb-2 relative z-10">02 / Career Trajectory</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mb-1 relative z-10">360° Ownership</h2>
+            <p class="text-sm text-slateBody relative z-10">Full-Funnel Buyer Journey Ownership from ground-level site visits to Senior Digital Marketer.</p>
+          </div>
+
+          <div class="editorial-card rounded-2xl p-6 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-orangeTint rounded-bl-full -z-0"></div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-widest text-orangeExec mb-2 relative z-10">03 / Core Growth Engine</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mb-1 relative z-10">Multi-Channel</h2>
+            <p class="text-xs sm:text-sm font-mono font-medium mt-1.5 text-orangeExec-deep relative z-10">Meta &amp; Google Ads + CRM Automation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE "FULL-FUNNEL GROWTH ARCHITECTURE" VISUALIZER -->
+    <section id="architecture" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-orangeExec mb-3">Signature Operational Framework</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ink">
+              Full-Funnel <span class="text-orange-gradient italic font-semibold">Growth Architecture</span>
+            </h2>
+          </div>
+          <p class="text-sm text-slateBody max-w-md">
+            Select any stage below to inspect the operational playbook, KPI focus, and active MarTech tools connecting paid media to closed property revenue.
+          </p>
+        </div>
+
+        <!-- Visual Funnel Progress Bar -->
+        <div class="w-full h-1.5 bg-stoneBorder/70 rounded-full overflow-hidden mb-6">
+          <div id="funnel-progress-bar" class="h-full bg-gradient-to-r from-orangeExec-bright to-orangeExec rounded-full transition-all duration-500" style="width: 25%;"></div>
+        </div>
+
+        <!-- 4-Stage Interactive Pipeline Selector -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-8" id="stage-selector">
+          <!-- Stage 01 -->
+          <button onclick="selectFunnelStage(0)" data-stage="0" class="stage-pill active editorial-card rounded-2xl p-5 text-left cursor-pointer group">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold text-orangeExec-deep px-2.5 py-0.5 rounded-md bg-orangeTint border border-apricotBorder">STAGE 01</span>
+              <svg class="w-4 h-4 text-orangeExec transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Acquisition &amp; Demand Capture</h3>
+            <p class="text-xs text-slateBody">Meta Ads, Google Ads (Search/Display/PMax), Landing Pages &amp; WhatsApp</p>
+          </button>
+
+          <!-- Stage 02 -->
+          <button onclick="selectFunnelStage(1)" data-stage="1" class="stage-pill editorial-card rounded-2xl p-5 text-left cursor-pointer group">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold text-orangeExec-deep px-2.5 py-0.5 rounded-md bg-orangeTint border border-apricotBorder">STAGE 02</span>
+              <svg class="w-4 h-4 text-orangeExec transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">CRM Routing &amp; Automation</h3>
+            <p class="text-xs text-slateBody">CRM Workflows, Automated Lead Routing, Assignment &amp; GTM Tracking</p>
+          </button>
+
+          <!-- Stage 03 -->
+          <button onclick="selectFunnelStage(2)" data-stage="2" class="stage-pill editorial-card rounded-2xl p-5 text-left cursor-pointer group">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold text-orangeExec-deep px-2.5 py-0.5 rounded-md bg-orangeTint border border-apricotBorder">STAGE 03</span>
+              <svg class="w-4 h-4 text-orangeExec transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Nurturing &amp; Pipeline Velocity</h3>
+            <p class="text-xs text-slateBody">Structured Lead Handling, Follow-ups, Quality Scoring &amp; Pipeline Mgmt</p>
+          </button>
+
+          <!-- Stage 04 -->
+          <button onclick="selectFunnelStage(3)" data-stage="3" class="stage-pill editorial-card rounded-2xl p-5 text-left cursor-pointer group">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold text-orangeExec-deep px-2.5 py-0.5 rounded-md bg-orangeTint border border-apricotBorder">STAGE 04</span>
+              <svg class="w-4 h-4 text-orangeExec transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Site Visits &amp; Revenue Closure</h3>
+            <p class="text-xs text-slateBody">Field Sales Sync, Site Visit Execution, Buyer Relationships &amp; GA4/Sheets</p>
+          </button>
+        </div>
+
+        <!-- Stage Telemetry & Playbook Detail Panel -->
+        <div id="stage-detail-panel" class="editorial-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FILTERABLE EXECUTIVE EXPERIENCE TIMELINE -->
+    <section id="experience" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-orangeExec mb-3">Career Progression</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ink">
+              Executive <span class="text-orange-gradient italic font-semibold">Experience</span>
+            </h2>
+          </div>
+
+          <!-- Role Filter Tabs -->
+          <div class="inline-flex flex-wrap gap-1.5 p-1.5 rounded-2xl bg-alabaster border border-stoneBorder">
+            <button onclick="filterExperience('all')" data-exp-filter="all" class="exp-filter-btn active px-3.5 py-2 rounded-xl text-xs font-mono transition-all bg-orangeExec text-white font-semibold shadow-xs cursor-pointer">
+              All Roles (4)
+            </button>
+            <button onclick="filterExperience('leadership')" data-exp-filter="leadership" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              Marketing Leadership (2)
+            </button>
+            <button onclick="filterExperience('crm-digital')" data-exp-filter="crm-digital" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              CRM &amp; Digital (1)
+            </button>
+            <button onclick="filterExperience('sales')" data-exp-filter="sales" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              Field Sales (1)
+            </button>
+          </div>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="relative pl-6 sm:pl-10 border-l-2 border-orangeExec/35 space-y-8" id="experience-list">
+          <!-- Role 1 -->
+          <article class="exp-item editorial-card rounded-3xl p-6 sm:p-8 relative" data-category="leadership">
+            <span class="absolute -left-[32px] sm:-left-[48px] top-8 w-3.5 h-3.5 rounded-full bg-orangeExec ring-4 ring-white shadow-[0_0_0_3px_rgba(234,88,12,0.2)]"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <div class="inline-flex items-center gap-2 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded-md bg-orangeTint border border-apricotBorder text-orangeExec-deep font-mono font-semibold text-[11px]">CURRENT ROLE</span>
+                  <span class="font-mono text-xs text-slateBody">Marketing Leadership</span>
+                </div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Senior Digital Marketer</h3>
+                <p class="text-base font-semibold text-orangeExec">MilkeKhareedo Pvt. Ltd.</p>
+              </div>
+              <div class="font-mono text-xs sm:text-sm font-medium text-ink bg-alabaster border border-stoneBorder px-3.5 py-2 rounded-xl self-start">
+                Feb 2026 – Present
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm sm:text-base text-slateBody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Lead end-to-end digital marketing strategy and campaign execution.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Manage Meta Ads, Google Ads, CRM workflows, lead routing, lead nurturing, and marketing automation.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Monitor CRM lead status, follow-ups, pipeline movement, and lead quality to improve conversion opportunities.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Optimize campaigns based on lead quality, performance data, and conversion outcomes.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="exp-item editorial-card rounded-3xl p-6 sm:p-8 relative" data-category="leadership">
+            <span class="absolute -left-[32px] sm:-left-[48px] top-8 w-3.5 h-3.5 rounded-full bg-white border-2 border-orangeExec ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <span class="font-mono text-xs font-medium text-orangeExec block mb-1">Marketing Leadership</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Senior Digital Marketer</h3>
+                <p class="text-base font-semibold text-orangeExec">Optiimus Prime</p>
+              </div>
+              <div class="font-mono text-xs sm:text-sm font-medium text-ink bg-alabaster border border-stoneBorder px-3.5 py-2 rounded-xl self-start">
+                May 2025 – Feb 2026
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm sm:text-base text-slateBody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Executed multi-channel digital marketing campaigns for real estate projects.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Managed lead generation campaigns and CRM-based lead follow-up processes.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Coordinated lead handling, qualification, follow-ups, and reporting to support sales conversions.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Improved lead generation and conversion performance through campaign optimization.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="exp-item editorial-card rounded-3xl p-6 sm:p-8 relative" data-category="crm-digital">
+            <span class="absolute -left-[32px] sm:-left-[48px] top-8 w-3.5 h-3.5 rounded-full bg-white border-2 border-orangeExec ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <span class="font-mono text-xs font-medium text-orangeExec block mb-1">CRM &amp; Digital Operations</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Digital Marketing Executive</h3>
+                <p class="text-base font-semibold text-orangeExec">Sri Lakshmi Narasimha Swamy Properties</p>
+              </div>
+              <div class="font-mono text-xs sm:text-sm font-medium text-ink bg-alabaster border border-stoneBorder px-3.5 py-2 rounded-xl self-start">
+                Apr 2023 – Apr 2025
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm sm:text-base text-slateBody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Managed digital campaigns and real estate lead generation activities.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Handled CRM operations, lead updates, lead follow-ups, and customer coordination.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Tracked leads through the sales process and supported the sales team with timely lead information.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="exp-item editorial-card rounded-3xl p-6 sm:p-8 relative" data-category="sales">
+            <span class="absolute -left-[32px] sm:-left-[48px] top-8 w-3.5 h-3.5 rounded-full bg-white border-2 border-orangeExec/75 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <span class="font-mono text-xs font-medium text-orangeExec-deep block mb-1">Field Sales Foundation</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Sales Executive</h3>
+                <p class="text-base font-semibold text-orangeExec">Sri Lakshmi Narasimha Swamy Properties</p>
+              </div>
+              <div class="font-mono text-xs sm:text-sm font-medium text-ink bg-alabaster border border-stoneBorder px-3.5 py-2 rounded-xl self-start">
+                Aug 2021 – Feb 2023
+              </div>
+            </div>
+            <ul class="space-y-2.5 text-sm sm:text-base text-slateBody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Conducted site visits and supported property sales closures.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-orangeExec mt-1.5 text-xs">◆</span>
+                <span>Built customer relationships and handled buyer interactions throughout the sales process.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CORE SKILLS & MARTECH BENTO GRID -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-orangeExec mb-3">Capabilities &amp; Ecosystem</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ink">
+              Core Skills &amp; <span class="text-orange-gradient italic font-semibold">MarTech Stack</span>
+            </h2>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="inline-flex flex-wrap gap-1.5 p-1.5 rounded-2xl bg-alabaster border border-stoneBorder">
+            <button onclick="filterSkills('all')" data-skill-filter="all" class="skill-filter-btn active px-3.5 py-2 rounded-xl text-xs font-mono bg-orangeExec text-white font-semibold shadow-xs transition-all cursor-pointer">
+              All Capabilities
+            </button>
+            <button onclick="filterSkills('paid')" data-skill-filter="paid" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              Paid Acquisition
+            </button>
+            <button onclick="filterSkills('crm')" data-skill-filter="crm" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              CRM &amp; Pipeline
+            </button>
+            <button onclick="filterSkills('analytics')" data-skill-filter="analytics" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-mono text-slateBody hover:text-ink transition-all cursor-pointer">
+              Analytics &amp; Web
+            </button>
+          </div>
+        </div>
+
+        <!-- Bento Grid covering all 9 resume bullet groups -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="skills-bento-grid">
+          <!-- Group 1: Digital Marketing Strategy & Campaign Management -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="paid">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Paid Acquisition</span>
+                <span class="font-mono text-xs text-slateBody">01</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Digital Marketing Strategy &amp; Campaign Management</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                End-to-end real estate campaign planning, audience segmentation, budget governance, and performance optimization calibrated to downstream sales quality.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Digital Marketing Strategy</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Campaign Management</span>
+            </div>
+          </div>
+
+          <!-- Group 2: CRM Management, Lead Handling & Lead Nurturing -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="crm">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">CRM &amp; Pipeline</span>
+                <span class="font-mono text-xs text-slateBody">02</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">CRM Management, Lead Handling &amp; Lead Nurturing</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Structured CRM database administration, lead status auditing, qualification protocols, and sustained buyer nurturing cadences.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">CRM Management</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Lead Handling</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Lead Nurturing</span>
+            </div>
+          </div>
+
+          <!-- Group 3: Lead Routing, Follow-ups & Sales Pipeline Management -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="crm">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">CRM &amp; Pipeline</span>
+                <span class="font-mono text-xs text-slateBody">03</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Lead Routing, Follow-ups &amp; Sales Pipeline Management</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Real-time lead assignment, disciplined sales follow-up tracking, and active pipeline progression from inquiry to property site visit.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Lead Routing</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Follow-ups</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Sales Pipeline</span>
+            </div>
+          </div>
+
+          <!-- Group 4: Meta Ads (Facebook & Instagram) | Google Ads (Search, Display, PMax) -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="paid">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Paid Acquisition</span>
+                <span class="font-mono text-xs text-slateBody">04</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Meta Ads &amp; Google Ads</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                High-converting paid acquisition across Facebook, Instagram, Google Search, Display, and Performance Max (PMax) tailored to real estate buyers.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Meta Ads (FB &amp; IG)</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Search, Display &amp; PMax</span>
+            </div>
+          </div>
+
+          <!-- Group 5: Marketing Automation & CRM Workflows -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="crm">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">CRM &amp; Pipeline</span>
+                <span class="font-mono text-xs text-slateBody">05</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Marketing Automation &amp; CRM Workflows</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Automated trigger workflows eliminating manual latency between ad lead capture, CRM record creation, and sales rep notification.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Marketing Automation</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">CRM Workflows</span>
+            </div>
+          </div>
+
+          <!-- Group 6: Meta Business Suite | GA4 | Google Tag Manager -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="analytics">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Analytics &amp; Web</span>
+                <span class="font-mono text-xs text-slateBody">06</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Meta Business Suite, GA4 &amp; GTM</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Full-stack attribution and event instrumentation using Google Tag Manager, GA4 conversion tracking, and Meta Business Suite governance.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Meta Business Suite</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">GA4</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Google Tag Manager</span>
+            </div>
+          </div>
+
+          <!-- Group 7: WordPress Website Management | Landing Page Optimization -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="analytics">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Analytics &amp; Web</span>
+                <span class="font-mono text-xs text-slateBody">07</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">WordPress &amp; Landing Page Optimization</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                WordPress site management and conversion-focused landing page optimization to maximize form completion rates from paid traffic.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">WordPress Management</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Landing Page CRO</span>
+            </div>
+          </div>
+
+          <!-- Group 8: Google Search Console | Excel & Google Sheets Reporting -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="analytics">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Analytics &amp; Web</span>
+                <span class="font-mono text-xs text-slateBody">08</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Search Console, Excel &amp; Sheets Reporting</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Organic search health monitoring via Google Search Console alongside executive funnel reporting in Excel and Google Sheets.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Google Search Console</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Excel &amp; Google Sheets</span>
+            </div>
+          </div>
+
+          <!-- Group 9: Canva | WhatsApp Marketing -->
+          <div class="skill-card editorial-card rounded-2xl p-6 flex flex-col justify-between" data-skill-cat="paid">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec-deep px-2.5 py-1 rounded-lg bg-orangeTint border border-apricotBorder">Creative &amp; Direct</span>
+                <span class="font-mono text-xs text-slateBody">09</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Canva Creative &amp; WhatsApp Marketing</h3>
+              <p class="text-sm text-slateBody leading-relaxed mb-4">
+                Rapid visual ad creative production in Canva paired with direct WhatsApp marketing journeys for instant buyer brochure delivery and follow-ups.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-stoneBorder">
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">Canva</span>
+              <span class="px-2.5 py-1 rounded-md bg-alabaster border border-stoneBorder font-mono text-[11px] font-medium text-ink">WhatsApp Marketing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ACADEMIC FOUNDATION SECTION -->
+    <section id="education" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="reveal">
+        <div class="mb-12">
+          <p class="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-orangeExec mb-3">Academic Foundation</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ink">
+            Education &amp; <span class="text-orange-gradient italic font-semibold">Credentials</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Diploma -->
+          <div class="editorial-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between border-l-4 border-l-orangeExec">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="px-3 py-1 rounded-xl bg-orangeTint border border-apricotBorder font-mono text-xs font-semibold text-orangeExec-deep">
+                  2017 – 2020
+                </span>
+                <svg class="w-6 h-6 text-orangeExec" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-2">Diploma</h3>
+              <p class="text-base text-slateBody font-semibold">GVR&amp;S Engineering &amp; Technology College</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stoneBorder flex items-center justify-between text-xs font-mono text-slateBody">
+              <span>Technical &amp; Analytical Foundation</span>
+              <span class="text-orangeExec font-semibold">Completed</span>
+            </div>
+          </div>
+
+          <!-- High School -->
+          <div class="editorial-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between border-l-4 border-l-orangeExec">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="px-3 py-1 rounded-xl bg-orangeTint border border-apricotBorder font-mono text-xs font-semibold text-orangeExec-deep">
+                  2016 – 2017
+                </span>
+                <svg class="w-6 h-6 text-orangeExec" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-2">High School</h3>
+              <p class="text-base text-slateBody font-semibold">AP Model School, Narsapuram</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stoneBorder flex items-center justify-between text-xs font-mono text-slateBody">
+              <span>Secondary Education</span>
+              <span class="text-orangeExec font-semibold">Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXECUTIVE CONTACT & DIRECT INQUIRY HUB -->
+    <section id="contact" class="py-20 pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="reveal">
+        <div class="editorial-card rounded-3xl p-7 sm:p-12 relative overflow-hidden">
+          <!-- Subtle Decorative Warm Orange Corner Glow -->
+          <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-orange-200/50 blur-[90px] rounded-full pointer-events-none"></div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start relative z-10">
+            <!-- Left Executive Pitch & Direct Channels -->
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <p class="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-orangeExec mb-3">Initiate Conversation</p>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ink leading-tight mb-4">
+                  Scale Your <span class="text-orange-gradient italic font-semibold">Pipeline &amp; Revenue</span>
+                </h2>
+                <p class="text-sm sm:text-base text-slateBody leading-relaxed">
+                  Looking for a Digital Marketing Manager who owns the complete buyer journey—from Meta &amp; Google Ads performance to CRM workflows, site visits, and closed sales? Let’s connect.
+                </p>
+              </div>
+
+              <!-- Quick Action Buttons -->
+              <div class="space-y-3">
+                <a href="https://wa.me/919966291014?text=Hello%20Venkatesh%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20Digital%20Marketing%20%26%20CRM%20opportunity." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between px-5 py-3.5 rounded-2xl bg-gradient-to-r from-orangeExec-bright to-orangeExec hover:from-orangeExec hover:to-orangeExec-deep text-white font-semibold text-sm transition-all shadow-lg shadow-orangeExec/20">
+                  <span class="flex items-center gap-2.5">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                    <span>Message Directly on WhatsApp</span>
+                  </span>
+                  <span class="font-mono text-xs">↗</span>
+                </a>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <button onclick="copyToClipboard('+91 9966291014', 'Phone number')" class="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-alabaster hover:bg-orangeTint border border-stoneBorder hover:border-apricotBorder text-xs font-mono font-medium text-ink transition-all cursor-pointer">
+                    <span>Copy +91 9966291014</span>
+                  </button>
+                  <button onclick="copyToClipboard('e.venkatesh219@gmail.com', 'Email address')" class="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-alabaster hover:bg-orangeTint border border-stoneBorder hover:border-apricotBorder text-xs font-mono font-medium text-ink transition-all cursor-pointer">
+                    <span>Copy Email</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-stoneBorder text-xs font-mono text-slateBody space-y-1.5">
+                <p>LOCATION: <span class="text-ink font-semibold">Davangere, Karnataka</span></p>
+                <p>EMAIL: <span class="text-orangeExec-deep font-semibold">e.venkatesh219@gmail.com</span></p>
+                <p>PHONE: <span class="text-orangeExec-deep font-semibold">+91 9966291014</span></p>
+              </div>
+            </div>
+
+            <!-- Right Interactive Brief / Email Composer -->
+            <div class="lg:col-span-7 bg-warmWash/80 border border-apricotBorder rounded-2xl p-6 sm:p-8">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-serif text-2xl font-bold text-ink">Project &amp; Role Inquiry Composer</h3>
+                <span class="font-mono text-[11px] font-semibold text-orangeExec-deep px-2.5 py-1 rounded-md bg-white border border-apricotBorder">INSTANT DISPATCH</span>
+              </div>
+
+              <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="sender-name" class="block font-mono text-[11px] font-semibold uppercase tracking-wider text-slateBody mb-1.5">Your Name / Organization *</label>
+                    <input type="text" id="sender-name" required placeholder="e.g., Rohan Mehta — Prestige Group" class="w-full px-4 py-3 rounded-xl bg-white border border-stoneBorder focus:border-orangeExec focus:outline-none text-sm text-ink placeholder-slateBody/50 transition-colors" />
+                  </div>
+                  <div>
+                    <label for="inquiry-type" class="block font-mono text-[11px] font-semibold uppercase tracking-wider text-slateBody mb-1.5">Inquiry Type</label>
+                    <select id="inquiry-type" class="w-full px-4 py-3 rounded-xl bg-white border border-stoneBorder focus:border-orangeExec focus:outline-none text-sm text-ink transition-colors">
+                      <option value="Full-Time Leadership Role">Full-Time Leadership Role</option>
+                      <option value="Performance Marketing & CRM Consulting">Performance Marketing &amp; CRM Consulting</option>
+                      <option value="Real Estate Lead Gen Campaign">Real Estate Lead Gen Campaign</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="sender-contact" class="block font-mono text-[11px] font-semibold uppercase tracking-wider text-slateBody mb-1.5">Your Email or Phone *</label>
+                  <input type="text" id="sender-contact" required placeholder="e.g., rohan@company.com / +91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-stoneBorder focus:border-orangeExec focus:outline-none text-sm text-ink placeholder-slateBody/50 transition-colors" />
+                </div>
+
+                <div>
+                  <label for="inquiry-message" class="block font-mono text-[11px] font-semibold uppercase tracking-wider text-slateBody mb-1.5">Project or Role Brief *</label>
+                  <textarea id="inquiry-message" rows="3" required placeholder="Share details about your growth goals, real estate portfolio, or leadership opening..." class="w-full px-4 py-3 rounded-xl bg-white border border-stoneBorder focus:border-orangeExec focus:outline-none text-sm text-ink placeholder-slateBody/50 transition-colors resize-none"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                  <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-orangeExec-bright to-orangeExec hover:from-orangeExec hover:to-orangeExec-deep text-white font-semibold text-sm transition-all shadow-md shadow-orangeExec/20 cursor-pointer">
+                    <span>Draft &amp; Open Email Client</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                  </button>
+                  <button type="button" onclick="sendViaWhatsApp()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white hover:bg-orangeTint border border-apricotBorder text-orangeExec-deep font-mono font-semibold text-xs transition-all cursor-pointer">
+                    <span>Send via WhatsApp ↗</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Crisp Editorial Footer -->
+  <footer class="border-t border-stoneBorder bg-alabaster py-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateBody">
+      <div class="flex items-center gap-3">
+        <span class="w-7 h-7 rounded-lg bg-orangeExec text-white font-serif text-sm font-bold flex items-center justify-center">EV</span>
+        <span class="font-medium text-ink">© <span id="current-year"></span> Elluri Venkatesh. All Rights Reserved.</span>
+      </div>
+      <div class="font-mono text-[11px] text-slateBody">
+        Digital Marketing Manager • CRM &amp; Performance Marketing Specialist
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Application Logic -->
+  <script>
+    // 1. Set Current Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 2. Full-Funnel Growth Architecture Data
+    const funnelStages = [
+      {
+        number: "STAGE 01",
+        progress: "25%",
+        title: "Acquisition & Demand Capture",
+        subtitle: "Engineering high-intent real estate buyer demand across paid search, social media, and conversion-tuned landing pages.",
+        playbook: [
+          "Architecting multi-channel lead generation campaigns across Meta Ads (Facebook & Instagram) and Google Ads (Search, Display, PMax).",
+          "Optimizing WordPress landing pages and instant WhatsApp marketing entry points to maximize qualified buyer inquiries.",
+          "Optimizing ad creative in Canva and bidding strategies against downstream CRM lead quality rather than surface-level CPL."
+        ],
+        tools: ["Meta Ads (Facebook & Instagram)", "Google Ads (Search, Display, PMax)", "Landing Page Optimization", "WhatsApp Marketing", "WordPress", "Canva"],
+        kpiFocus: "Qualified Cost Per Lead (CPL) & Landing Page Conversion Rate",
+        impactNote: "Campaigns continuously calibrated against downstream CRM qualification and site-visit conversion rates."
+      },
+      {
+        number: "STAGE 02",
+        progress: "50%",
+        title: "CRM Routing & Automation",
+        subtitle: "Eliminating speed-to-lead decay through instant CRM ingestion, automated routing rules, and accurate pixel/tag attribution.",
+        playbook: [
+          "Building automated CRM workflows that ingest ad leads in real time and execute instant lead assignment to sales representatives.",
+          "Configuring Meta Business Suite & Google Tag Manager (GTM) tracking to capture clean conversion signals across every funnel touchpoint.",
+          "Triggering immediate automated WhatsApp follow-ups with project brochures and site coordinates upon form submission."
+        ],
+        tools: ["CRM Workflows", "Automated Lead Routing", "Instant Lead Assignment", "Meta Business Suite", "Google Tag Manager (GTM)"],
+        kpiFocus: "Sub-Minute Speed-to-Lead & 100% Attribution Accuracy",
+        impactNote: "Automated routing ensures zero lead leakage between ad platforms and the sales floor."
+      },
+      {
+        number: "STAGE 03",
+        progress: "75%",
+        title: "Nurturing & Pipeline Velocity",
+        subtitle: "Maintaining disciplined pipeline momentum through structured lead handling, multi-touch follow-ups, and quality scoring.",
+        playbook: [
+          "Executing structured lead handling protocols, status updates, and multi-touch follow-ups across CRM and WhatsApp channels.",
+          "Implementing lead quality scoring to prioritize high-intent buyers and guide sales team daily call queues.",
+          "Monitoring pipeline stage movement to eliminate bottlenecks and accelerate progression toward scheduled site visits."
+        ],
+        tools: ["Structured Lead Handling", "Multi-Touch Follow-ups", "Lead Quality Scoring", "Sales Pipeline Management", "Lead Nurturing"],
+        kpiFocus: "Lead-to-Qualified Ratio & Pipeline Stage Velocity",
+        impactNote: "Tight feedback loops between marketing data and CRM follow-ups convert cold inquiries into warm prospects."
+      },
+      {
+        number: "STAGE 04",
+        progress: "100%",
+        title: "Site Visits & Revenue Closure",
+        subtitle: "Leveraging firsthand field sales experience to align digital marketing operations directly with site visits and closed deals.",
+        playbook: [
+          "Coordinating closely with field sales teams for site visit execution and buyer relationship management—backed by hands-on experience conducting site visits and closing property sales.",
+          "Delivering transparent conversion and funnel reporting via GA4, Excel, and Google Sheets to guide executive budget allocation.",
+          "Feeding closed-won sales outcomes back into Meta and Google Ads to train bidding algorithms on ideal buyer profiles."
+        ],
+        tools: ["Field Sales Coordination", "Site Visit Execution", "Buyer Relationship Management", "GA4", "Excel & Google Sheets Reporting"],
+        kpiFocus: "Site Visit Turnout Rate & Closed-Won Revenue ROI",
+        impactNote: "Rare dual-lens advantage: a Digital Marketing Manager who has personally conducted site visits and closed sales."
+      }
+    ];
+
+    function selectFunnelStage(index) {
+      const stage = funnelStages[index];
+      const buttons = document.querySelectorAll('.stage-pill');
+      buttons.forEach((btn, idx) => {
+        if (idx === index) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      const progressBar = document.getElementById('funnel-progress-bar');
+      if (progressBar) {
+        progressBar.style.width = stage.progress;
+      }
+
+      const panel = document.getElementById('stage-detail-panel');
+      panel.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-8 space-y-5">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="font-mono text-xs px-3 py-1 rounded-lg bg-orangeExec text-white font-semibold">${stage.number}</span>
+              <span class="font-mono text-xs font-semibold text-orangeExec-deep uppercase tracking-wider">Operational Playbook</span>
+            </div>
+            <div>
+              <h3 class="font-serif text-3xl sm:text-4xl font-bold text-ink mb-2">${stage.title}</h3>
+              <p class="text-sm sm:text-base text-slateBody leading-relaxed">${stage.subtitle}</p>
+            </div>
+            <ul class="space-y-3 pt-2">
+              ${stage.playbook.map(item => `
+                <li class="flex items-start gap-3 text-sm sm:text-base text-ink/90">
+                  <span class="text-orangeExec font-bold mt-0.5">✦</span>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <div class="lg:col-span-4 space-y-5 bg-warmWash border border-apricotBorder rounded-2xl p-6">
+            <div>
+              <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-orangeExec mb-1">Primary KPI Focus</p>
+              <p class="font-serif text-2xl font-bold text-ink">${stage.kpiFocus}</p>
+              <p class="text-xs text-slateBody mt-1.5 leading-relaxed">${stage.impactNote}</p>
+            </div>
+            <div class="pt-4 border-t border-apricotBorder/70">
+              <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slateBody mb-3">Active Stack &amp; Levers</p>
+              <div class="flex flex-wrap gap-2">
+                ${stage.tools.map(tool => `
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-stoneBorder font-mono text-[11px] font-medium text-ink shadow-2xs">${tool}</span>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Initialize Stage 01 on load
+    selectFunnelStage(0);
+
+    // 3. Experience Timeline Filter
+    function filterExperience(category) {
+      const buttons = document.querySelectorAll('.exp-filter-btn');
+      buttons.forEach(btn => {
+        if (btn.dataset.expFilter === category) {
+          btn.classList.add('bg-orangeExec', 'text-white', 'font-semibold', 'shadow-xs');
+          btn.classList.remove('text-slateBody');
+        } else {
+          btn.classList.remove('bg-orangeExec', 'text-white', 'font-semibold', 'shadow-xs');
+          btn.classList.add('text-slateBody');
+        }
+      });
+
+      const items = document.querySelectorAll('.exp-item');
+      items.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // 4. Skills Bento Filter
+    function filterSkills(category) {
+      const buttons = document.querySelectorAll('.skill-filter-btn');
+      buttons.forEach(btn => {
+        if (btn.dataset.skillFilter === category) {
+          btn.classList.add('bg-orangeExec', 'text-white', 'font-semibold', 'shadow-xs');
+          btn.classList.remove('text-slateBody');
+        } else {
+          btn.classList.remove('bg-orangeExec', 'text-white', 'font-semibold', 'shadow-xs');
+          btn.classList.add('text-slateBody');
+        }
+      });
+
+      const cards = document.querySelectorAll('.skill-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.skillCat === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // 5. Clipboard Utility (Using execCommand fallback per iframe rules) & Custom Orange Toast
+    function copyToClipboard(text, label) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.focus();
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied: ${text}`);
+      } catch (err) {
+        showToast(`Unable to copy ${label}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl bg-white/95 backdrop-blur-xl border border-orangeExec/40 text-ink shadow-xl transform transition-all duration-300 translate-y-2 opacity-0';
+      toast.innerHTML = `
+        <span class="w-2.5 h-2.5 rounded-full bg-orangeExec"></span>
+        <span class="font-mono text-xs font-medium text-ink">${message}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    // 6. Interactive Inquiry Form Handlers
+    function handleInquirySubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const scope = document.getElementById('inquiry-type').value;
+      const contact = document.getElementById('sender-contact').value.trim();
+      const message = document.getElementById('inquiry-message').value.trim();
+
+      const subject = encodeURIComponent(`[Portfolio Inquiry] ${scope} — ${name}`);
+      const body = encodeURIComponent(
+        `Hello Elluri Venkatesh,\n\n` +
+        `Name / Organization: ${name}\n` +
+        `Inquiry Type: ${scope}\n` +
+        `Contact Details: ${contact}\n\n` +
+        `Brief:\n${message}\n\n` +
+        `Best regards,\n${name}`
+      );
+
+      showToast('Opening your email client with drafted brief...');
+      window.location.href = `mailto:e.venkatesh219@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function sendViaWhatsApp() {
+      const name = document.getElementById('sender-name').value.trim() || 'Prospective Partner';
+      const scope = document.getElementById('inquiry-type').value;
+      const contact = document.getElementById('sender-contact').value.trim();
+      const message = document.getElementById('inquiry-message').value.trim() || 'I would like to connect regarding Digital Marketing & CRM leadership.';
+
+      const text = encodeURIComponent(
+        `Hello Venkatesh, I am ${name}${contact ? ` (${contact})` : ''}.\n` +
+        `Inquiry Type: ${scope}\n` +
+        `Message: ${message}`
+      );
+
+      showToast('Launching WhatsApp conversation...');
+      window.open(`https://wa.me/919966291014?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // 7. Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 8. Scroll Reveal Intersection Observer
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 9. Subtle Cursor Glow Tracking
+    const cursorGlow = document.getElementById('cursor-glow');
+    window.addEventListener('mousemove', (e) => {
+      if (cursorGlow) {
+        cursorGlow.style.left = `${e.clientX}px`;
+        cursorGlow.style.top = `${e.clientY}px`;
+      }
+    });
+  </script>
+</body>
+</html>
